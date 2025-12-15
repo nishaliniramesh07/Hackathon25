@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - College Event & Hackathon</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Full-width background section */
+        .hero {
+            background-image: url('imagee(2).jpg'); /* Replace with your background image */
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.2); /* Dark overlay */
+        }
+
+        .hero h1 {
+            position: relative;
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .hero p {
+            position: relative;
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        /* Card section */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            padding: 20px;
+            flex: 0 1 calc(30% - 40px);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            color: #007BFF; /* Primary color */
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                flex: 0 1 calc(100% - 40px);
+            }
+
+            .hero h1 {
+                font-size: 2.5em;
+            }
+
+            .hero p {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <center>
+        <h1>About Us</h1>
+        <p>Join us for an exciting journey of innovation and creativity!</p>
+        </center>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2>Our Mission</h2>
+            <p>At [Event Name], our mission is to inspire and empower students to harness their creativity and technical skills through collaborative innovation. We aim to create an inclusive environment where participants can explore new ideas, tackle real-world challenges, and develop solutions that make a positive impact.</p>
+    <p>We believe in the power of teamwork and diversity, bringing together individuals from various backgrounds and disciplines to foster a culture of learning and growth. Our hackathon serves as a platform for students to connect with industry professionals, gain hands-on experience, and showcase their talents.</p>
+    <p>Through workshops, mentorship, and networking opportunities, we strive to equip participants with the tools and knowledge they need to succeed in the ever-evolving tech landscape. Join us in our mission to cultivate the next generation of innovators and leaders!</p>
+        </div>
+        <div class="card">
+            <h2>Our Vision</h2>
+            <p>At [Event Name], we envision a future where innovation knows no bounds and every student has the opportunity to turn their ideas into reality. We aim to be a catalyst for change, fostering a vibrant community of thinkers, creators, and problem solvers who are passionate about using technology for good.</p>
+            <p>We believe that by providing a platform for collaboration and creativity, we can empower the next generation of leaders to address pressing global challenges. Our vision is to create an ecosystem where students from diverse backgrounds can come together to share knowledge, inspire one another, and develop solutions that have a meaningful impact on society.</p>
+            <p>Through our events, we aspire to cultivate a culture of continuous learning and innovation, encouraging participants to push the boundaries of what is possible. Together, we can shape a brighter future, where technology serves as a force for positive change in the world.</p>
+        </div>
+        <div class="card">
+            <h2>What We Offer</h2>
+            <p>At [Event Name], we provide a comprehensive experience designed to enhance your skills, foster collaboration, and ignite your creativity. Here’s what you can expect:</p>
+    
+    <ul>
+        <li><strong>Workshops:</strong> Participate in hands-on workshops led by industry experts covering a range of topics, from coding and design to entrepreneurship and project management.</li>
+        <li><strong>Mentorship:</strong> Gain valuable insights and guidance from experienced mentors who are eager to share their knowledge and help you navigate your projects.</li>
+        <li><strong>Networking Opportunities:</strong> Connect with fellow participants, industry professionals, and potential employers. Build relationships that can last beyond the event.</li>
+        <li><strong>Prizes and Recognition:</strong> Compete for exciting prizes and recognition for your hard work and innovative solutions. Showcase your projects to a panel of judges and industry leaders.</li>
+        <li><strong>Access to Resources:</strong> Enjoy access to tools, software, and resources that can help you bring your ideas to life. We provide everything you need to succeed during the hackathon.</li>
+        <li><strong>Community Support:</strong> Join a vibrant community of like-minded individuals who share your passion for technology and innovation. Collaborate, share ideas, and learn from one another.</li>
+    </ul>
+
+    <p>Whether you’re a seasoned developer or just starting your journey, [Event Name] offers something for everyone. Join us and take the first step towards transforming your ideas into reality!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 College Event & Hackathon. All rights reserved.</p>
+    </footer>
+</body>
+</html>
